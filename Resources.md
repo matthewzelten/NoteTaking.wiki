@@ -1,3 +1,18 @@
+Example Storyboards
+
+https://www.figma.com/proto/bh5f84oIEU3nPKicuKOBUI/SnapGreen?node-id=1%3A10&scaling=min-zoom(mobile, low fidelity)
+
+https://www.figma.com/file/rwvDW4MBXvO3duub7Jva10/Club-Sports?node-id=0%3A1(web, high fidelity)
+
+https://github.com/jandrewtorres/BioWars/wiki/Storyboard(web, medium fidelity)
+
+https://www.figma.com/file/UlfzbnwB736Uien6Gj9IHU/MyDiaryApp?node-id=0%3A1(web, low fidelity)
+
+https://www.figma.com/file/gYEXAMvHRGv5uwydDPbMMg/Landing-Page%2FContact-Details?node-id=0%3A1(web, medium-high fidelity)
+
+
+
+
 For your reference, here’s a catalog of UIdesign patterns to inspire your app development
 
 •http://ui-patterns.com/patterns
